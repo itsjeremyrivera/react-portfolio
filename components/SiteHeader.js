@@ -11,6 +11,7 @@ export default function SiteHeader({ resumeUrl = "/JeremyRiveraResume.pdf" }) {
 
   const links = [
     ["Work", "/#work", false],
+    ["AI workflow", "/#workflow", false],
     ["About", "/about", false],
     ["Résumé PDF", resumeUrl, true],
     ["Contact", "/#contact", false],

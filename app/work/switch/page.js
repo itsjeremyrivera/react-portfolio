@@ -65,7 +65,7 @@ export default function SwitchCaseStudy() {
         <section className="case-hero shell" id="top">
           <a className="case-back" href="/#work">&larr; Back to selected work</a>
           <p className="eyebrow">Switch by Quadient / Digital mail SaaS</p>
-          <h1>Turning physical mail into a guided digital workflow.</h1>
+          <h1>Checking a mailing before it goes to print.</h1>
           <p className="case-lede">
             I designed across the Switch experience to help businesses prepare, send,
             and track physical mail without relying on printers, postage equipment,
@@ -96,7 +96,7 @@ export default function SwitchCaseStudy() {
         <section id="context" className="case-section shell">
           <div className="case-section-heading">
             <p className="eyebrow">01 / Context</p>
-            <h2>A familiar task with a surprising amount of operational complexity.</h2>
+            <h2>When does a mistake get expensive?</h2>
           </div>
           <div className="case-section-copy">
             <p>
@@ -119,8 +119,7 @@ export default function SwitchCaseStudy() {
           </div>
           <p>
             By March 2023, Quadient reported that more than 20,000 customers had signed up for
-            Switch. At that scale, consistent guidance, error prevention, and clear status feedback
-            were essential parts of the product experience.
+            Switch. This figure describes the product’s reach across the company.
           </p>
           <a
             href="https://mail.quadient.com/en-ca/news/20000_Customers_Signed_Up_for_Switch_Online_Mail_Platform"
@@ -134,7 +133,7 @@ export default function SwitchCaseStudy() {
         <section id="research" className="case-section shell switch-competitive-section">
           <div className="case-section-heading">
             <p className="eyebrow">02 / Competitive frame</p>
-            <h2>Learn from the market standard without copying its complexity.</h2>
+            <h2>Which postal conventions would customers recognize?</h2>
           </div>
           <div className="case-section-copy">
             <p>
@@ -144,9 +143,7 @@ export default function SwitchCaseStudy() {
               and where a browser-based workflow could feel more guided.
             </p>
             <p>
-              Switch kept the operational safeguards people expected while organizing them around
-              the task of sending a document. The goal was a clear sequence, not a feature-for-feature
-              copy of an incumbent shipping tool.
+              I put USPS address verification in the contact workflow. Customers could check a recipient while working on their address book, before choosing a mailing service or paying postage.
             </p>
             <a className="case-source-link" href="https://www.stamps.com/download/" target="_blank" rel="noreferrer">
               View the Stamps.com product reference <span aria-hidden="true">&#8599;</span>
@@ -195,7 +192,7 @@ export default function SwitchCaseStudy() {
         <section id="design-priorities" className="case-section shell switch-priorities-section">
           <div className="case-section-heading">
             <p className="eyebrow">04 / Design priorities</p>
-            <h2>Use clarity to reduce risk across the mailing journey.</h2>
+            <h2>What needs checking before Send?</h2>
           </div>
           <div className="switch-priority-list">
             {designPriorities.map((priority) => (
@@ -210,7 +207,7 @@ export default function SwitchCaseStudy() {
         <section id="contribution" className="case-section shell switch-contribution-section">
           <div className="case-section-heading">
             <p className="eyebrow">05 / Contribution</p>
-            <h2>A product designer working across the complete service.</h2>
+            <h2>What I owned</h2>
           </div>
           <div className="case-section-copy">
             <p>
@@ -220,8 +217,7 @@ export default function SwitchCaseStudy() {
               remained practical to build and consistent in production.
             </p>
             <p>
-              The result is a strong example of the work I do best: making a complex operational
-              system feel understandable without stripping away the controls people need.
+              The key distinction for me was timing. Customers need address and cost information before they commit. After that, they need to know where the letter is.
             </p>
           </div>
         </section>

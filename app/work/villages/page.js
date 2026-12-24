@@ -20,8 +20,8 @@ export default function VillagesCaseStudy() {
           <header className={styles.intro} id="top">
             <a className={styles.back} href="/#work">← Selected work</a>
             <p className="eyebrow">The Villages / Homefinder</p>
-            <h1>A better way to find a place to call home.</h1>
-            <p className={styles.lede}>I helped design and build a connected home search experience, bringing listings, filters, maps, and property details together across web and mobile.</p>
+            <h1>Compare homes without losing the map.</h1>
+            <p className={styles.lede}>I designed Homefinder’s search, filters, and listing details and helped implement them in Angular. The same interface runs on The Villages website and inside its mobile apps.</p>
             <dl className={styles.meta}>
               <div><dt>My role</dt><dd>Product design + Angular implementation</dd></div>
               <div><dt>Team</dt><dd>4 design engineers + 2 software engineers</dd></div>
@@ -40,19 +40,19 @@ export default function VillagesCaseStudy() {
           </div>
 
           <section id="context" className={`${styles.chapter} ${styles.split}`}>
-            <div><p className="eyebrow">01 / The challenge</p><h2>Make a complex search feel familiar.</h2></div>
+            <div><p className="eyebrow">01 / The challenge</p><h2>What should stay familiar?</h2></div>
             <div className={styles.copy}>
               <p>Homefinder brings new homes, pre-owned homes, and homesites into one search. Returning visitors already knew the legacy tool, while the underlying listing data included overlapping and ambiguous attributes.</p>
-              <p>I worked with stakeholders to turn that complexity into useful choices, preserving familiar browsing behavior while clarifying the hierarchy of filters, results, and home details.</p>
+              <p>I worked with stakeholders to decide which property attributes belonged together. We kept the familiar list and map side by side on desktop and put the more detailed criteria in a separate panel.</p>
             </div>
           </section>
 
           <section id="interaction-model" className={styles.chapter}>
             <div className={styles.split}>
-              <div><p className="eyebrow">02 / Search & details</p><h2>Keep the journey connected.</h2></div>
+              <div><p className="eyebrow">02 / Search & details</p><h2>What stays on the screen?</h2></div>
               <div>
-                <article className={styles.decision}><span>01</span><div><h3>Refine without crowding the search</h3><p>A dedicated filter layer organizes price, home features, location, and property criteria while keeping the main canvas focused on results.</p></div></article>
-                <article className={styles.decision}><span>02</span><div><h3>Inspect a home without losing your place</h3><p>Property details open over the search. Photography, specifications, floor plans, and contact actions stay together in one focused view.</p></div></article>
+                <article className={styles.decision}><span>01</span><div><h3>Refine without crowding the search</h3><p>Price, square footage, and garage size all matter, but showing every control would crowd the map. I grouped those choices in a panel that opens over it. The list stays visible.</p></div></article>
+                <article className={styles.decision}><span>02</span><div><h3>Inspect a home without losing your place</h3><p>I designed the details to open over the search. A buyer can check photos and a floor plan, close the listing, and compare the house next door.</p></div></article>
               </div>
             </div>
             <div className={styles.screens}>
@@ -63,8 +63,8 @@ export default function VillagesCaseStudy() {
 
           <section id="mobile" className={styles.chapter}>
             <p className="eyebrow">03 / Mobile experience</p>
-            <h2>The same journey, designed for a smaller screen.</h2>
-            <p className={styles.copy}>Search, filters, and home details adapt around touch. The phone stays the same size while the content moves inside it.</p>
+            <h2>On a phone, listings come first.</h2>
+            <p className={styles.copy}>The desktop layout gives the list and map room to sit side by side. On mobile, I gave the cards the full width and kept Map and Filters within reach above them.</p>
             <div className={styles.mobileShowcase}>
               <div><h3>Explore Homefinder in motion.</h3><p className={styles.copy}>Browse the listings, open a home, and explore its details in a recording of the public mobile experience.</p><a className="button secondary inline-button" href="https://www.thevillages.com/homefinder/" target="_blank" rel="noreferrer">Open live Homefinder <span aria-hidden="true">↗</span></a></div>
               <PhoneMockup src="/images/villages/homefinder-mobile-poster.jpg" videoSrc="/images/villages/homefinder-mobile-walkthrough.mp4" alt="Mobile Homefinder recording showing listing scroll, property details, expandable features, and the photo gallery" caption="Recorded from live Homefinder at a 390px mobile viewport. Press play to watch." />
@@ -78,13 +78,13 @@ export default function VillagesCaseStudy() {
           </section>
 
           <section id="platform-strategy" className={`${styles.chapter} ${styles.split}`}>
-            <div><p className="eyebrow">04 / Implementation</p><h2>One interface foundation across platforms.</h2></div>
-            <div className={styles.copy}><p>The Angular micro-frontend gives the web and embedded mobile experience a shared foundation. Filters, listing cards, responsive behavior, and iconography follow the same product logic.</p><p>Working directly in the frontend let me resolve responsive details with engineering and carry the design through implementation.</p><div className={styles.platforms} aria-label="Implementation scope"><span>Angular micro-frontend</span><span>Responsive web</span><span>Embedded mobile</span></div></div>
+            <div><p className="eyebrow">04 / Implementation</p><h2>One Angular application, two layouts.</h2></div>
+            <div className={styles.copy}><p>We used an Angular micro-frontend so the website and the mobile apps could share the same listing cards, filters, and icons.</p><p>I worked on the responsive code with engineering. That let me adjust the layout of the cards and search controls in the same interface buyers use.</p><div className={styles.platforms} aria-label="Implementation scope"><span>Angular micro-frontend</span><span>Responsive web</span><span>Embedded mobile</span></div></div>
           </section>
 
           <section id="contribution" className={`${styles.chapter} ${styles.split}`}>
-            <div><p className="eyebrow">05 / My contribution</p><h2>From ambiguous requirements to working interfaces.</h2></div>
-            <div className={styles.copy}><p>I clarified requirements with stakeholders, helped structure the property information, and designed the search, filter, and detail patterns. My contribution also included iconography, Angular implementation, and responsive refinement alongside the engineering team.</p><p>The result presented here is the public Homefinder experience, with one continuous path from discovery to evaluating a home.</p></div>
+            <div><p className="eyebrow">05 / My contribution</p><h2>What I designed and built.</h2></div>
+            <div className={styles.copy}><p>I clarified requirements with stakeholders, helped structure the property information, and designed the search, filter, and detail patterns. My contribution also included iconography, Angular implementation, and responsive refinement alongside the engineering team.</p><p>You can try the public version above. Open a home, check the floor plan, then close it to see how the search stays in place.</p></div>
           </section>
           <div className={styles.next}><NextCaseStudy href="/work/parcel-pending" company="Parcel Pending by Quadient" title="A focused multilingual kiosk experience for self-service parcel pickup." /></div>
         </div>

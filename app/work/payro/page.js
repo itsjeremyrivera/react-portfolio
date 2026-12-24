@@ -35,17 +35,17 @@ const productImages = [
   {
     src: "/images/payro/frictionless-underwriting.jpeg",
     alt: "Payro underwriting experience shown on desktop and mobile",
-    title: "Frictionless underwriting",
+    title: "Payroll and ownership details",
   },
   {
     src: "/images/payro/white-glove-onboarding.jpeg",
     alt: "Payro onboarding and account setup screens",
-    title: "White-glove onboarding",
+    title: "Setting up an account",
   },
   {
     src: "/images/payro/clean-dashboard.jpeg",
     alt: "Payro dashboard showing funding and payroll information",
-    title: "A clean operational dashboard",
+    title: "Payroll and funding at a glance",
   },
 ];
 
@@ -65,11 +65,9 @@ export default function PayroCaseStudy() {
         <section className="case-hero shell" id="top">
           <a className="case-back" href="/#work">← Back to selected work</a>
           <p className="eyebrow">Payro Finance / Financial SaaS</p>
-          <h1>Making payroll financing feel clear, fast, and trustworthy.</h1>
+          <h1>Applying for funding before payroll is due.</h1>
           <p className="case-lede">
-            I translated Payro Finance&apos;s lending operations into a customer portal
-            designed to help small-business owners apply for and manage payroll funding
-            with less friction.
+            I designed Payro’s customer portal for small-business owners. I mapped how they apply for funding, verify their business, and manage payroll financing after approval.
           </p>
           <div className="case-meta" aria-label="Project details">
             <div><span>Role</span><strong>UX research and product design</strong></div>
@@ -91,13 +89,11 @@ export default function PayroCaseStudy() {
         <section id="context" className="case-section shell">
           <div className="case-section-heading">
             <p className="eyebrow">01 / Context</p>
-            <h2>A focused lending product for a critical business need.</h2>
+            <h2>What does an owner need before payday?</h2>
           </div>
           <div className="case-section-copy">
             <p>
-              Payro had a specific vision: financing built only for payroll. For small-business
-              owners navigating cash-flow pressure, the experience needed to make a high-stakes
-              process feel understandable, secure, and manageable.
+              A business owner needs to cover payroll. Payro needs information about the business before it can offer financing. I had to decide how much to ask for at signup and what could wait.
             </p>
             <p>
               I studied the company&apos;s operations and shaped them into a custom web application,
@@ -109,13 +105,11 @@ export default function PayroCaseStudy() {
         <section id="research" className="case-section shell case-process-section">
           <div className="case-section-heading">
             <p className="eyebrow">02 / Research and structure</p>
-            <h2>Turn the operational model into a journey people can follow.</h2>
+            <h2>Where should verification happen?</h2>
           </div>
           <div className="case-section-copy">
             <p>
-              Competitive research exposed familiar lending patterns and opportunities to reduce
-              confusion. From there, I mapped the architecture, sketched the core interactions,
-              and refined the onboarding flow before committing to polished UI.
+              I reviewed other lending products, then sketched the steps on paper. The sketches separate the first application from questions about monthly expenses, bank statement uploads, and business verification. I mapped those steps before designing the screens.
             </p>
           </div>
           <div className="case-process-grid">
@@ -132,7 +126,7 @@ export default function PayroCaseStudy() {
           <div className="shell">
             <div className="case-section-heading">
               <p className="eyebrow">03 / Product experience</p>
-              <h2>Progressive guidance without losing operational depth.</h2>
+              <h2>From signup to the first funding request.</h2>
             </div>
             <p className="case-product-intro">
               The final experience breaks the financing journey into focused moments, gives customers
@@ -152,11 +146,11 @@ export default function PayroCaseStudy() {
         <section id="design-system" className="case-section shell case-system-section">
           <div className="case-section-heading">
             <p className="eyebrow">04 / System and handoff</p>
-            <h2>A reusable foundation for the product team.</h2>
+            <h2>What I handed off to engineering.</h2>
           </div>
           <div className="case-section-copy">
             <p>
-              The work culminated in a detailed Figma design system that gave engineering reusable
+              I built a Figma design system that gave engineering reusable
               components, states, and visual patterns for implementing and extending the product.
             </p>
           </div>
@@ -169,7 +163,7 @@ export default function PayroCaseStudy() {
         <NextCaseStudy
           href="/work/villages"
           company="The Villages"
-          title="Modernizing home search across web and mobile."
+          title="Compare homes without losing the map."
         />
       </main>
 

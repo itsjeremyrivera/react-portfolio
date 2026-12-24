@@ -26,8 +26,8 @@ export default function ParcelPendingCaseStudy() {
           <header className={styles.intro} id="top">
             <a className={styles.back} href="/#work">← Selected work</a>
             <p className="eyebrow">Parcel Pending by Quadient</p>
-            <h1>From pickup code to parcel, with less friction.</h1>
-            <p className={styles.lede}>I designed the kiosk interaction around a clear resident goal: enter or scan a pickup code, retrieve the parcel, and get on with the day.</p>
+            <h1>Picking up a parcel in English or Spanish.</h1>
+            <p className={styles.lede}>I designed the touchscreen residents use at a Parcel Pending locker. They can type a six-digit pickup code or scan a barcode to open the right door.</p>
             <dl className={styles.meta}>
               <div><dt>My role</dt><dd>UX/UI design</dd></div>
               <div><dt>Scope</dt><dd>Kiosk interaction + localization</dd></div>
@@ -46,8 +46,8 @@ export default function ParcelPendingCaseStudy() {
           <div className={styles.contents}><CaseStudyNavigation sections={[["strategy", "The task"], ["production-flow", "Pickup flow"], ["localization", "Localization"], ["design-decisions", "Design decisions"], ["contribution", "My contribution"]]} /></div>
 
           <section id="strategy" className={`${styles.chapter} ${styles.split}`}>
-            <div><p className="eyebrow">01 / The task</p><h2>Help people finish what they came to do.</h2></div>
-            <div className={styles.copy}><p>Residents arrive at the locker with a pickup code received by email or SMS. The kiosk connects that notification to a physical pickup.</p><p>I focused the interface on the information needed at that moment: what to have ready, where to enter it, and how to continue. Secondary controls remain available without competing with the pickup task.</p></div>
+            <div><p className="eyebrow">01 / The task</p><h2>From a text message to a locker door.</h2></div>
+            <div className={styles.copy}><p>Residents arrive at the locker with a pickup code received by email or SMS. The kiosk connects that notification to a physical pickup.</p><p>I put the scanning option in the instruction above the field. Residents who have a barcode can skip typing, and anyone with a numeric code can use the keypad immediately.</p></div>
           </section>
 
           <section id="production-flow" className={styles.chapter}>
@@ -69,7 +69,7 @@ export default function ParcelPendingCaseStudy() {
           </section>
 
           <section id="design-decisions" className={`${styles.chapter} ${styles.split}`}>
-            <div><p className="eyebrow">04 / Design decisions</p><h2>Give each element a clear job.</h2></div>
+            <div><p className="eyebrow">04 / Design decisions</p><h2>Why the keypad stays put.</h2></div>
             <div>{decisions.map(([title, copy], i) => <article className={styles.decision} key={title}><span>0{i + 1}</span><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div>
           </section>
 
@@ -83,7 +83,7 @@ export default function ParcelPendingCaseStudy() {
 
           <section id="contribution" className={`${styles.chapter} ${styles.split}`}>
             <div><p className="eyebrow">05 / My contribution</p><h2>Connecting a digital task to a physical service.</h2></div>
-            <div className={styles.copy}><p>My work centered on task framing, code entry, touchscreen hierarchy, and localized states. The design connected the resident&apos;s pickup notification to the interaction at the locker.</p><p>The central design decision was to keep the experience focused, with the controls and instructions needed to complete a brief, repeatable task.</p></div>
+            <div className={styles.copy}><p>My work centered on task framing, code entry, touchscreen hierarchy, and localized states. The design connected the resident&apos;s pickup notification to the interaction at the locker.</p><p>The Spanish instruction takes more room. I kept the field, keys, and help control in the same places so that switching languages wouldn’t force someone to find them again.</p></div>
           </section>
           <div className={styles.next}><NextCaseStudy href="/work/switch" company="Switch by Quadient" title="Turning physical mail into a guided digital workflow." /></div>
         </div>

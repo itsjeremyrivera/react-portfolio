@@ -59,7 +59,7 @@ export default function OpenGraphImage() {
           </div>
 
           <div style={{ display: "flex", maxWidth: 920, fontSize: 66, fontWeight: 700, lineHeight: 1.08, letterSpacing: "-0.045em" }}>
-            I make complex products easier to build, use, and scale.
+            I design products and write the code.
           </div>
 
           <div style={{ display: "flex", alignItems: "center", gap: 14, color: "#b8c2d3", fontSize: 22 }}>

@@ -8,14 +8,14 @@ export const metadata = {
     template: "%s | Jeremy Rivera",
   },
   description:
-    "Product Designer bridging UX and front-end engineering across enterprise software, SaaS, dashboards, and mobile products.",
+    "Jeremy Rivera is a product designer who writes front-end code. Explore Homefinder, parcel locker kiosks, and how he orchestrates AI agents.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Jeremy Rivera | Product Designer",
     description:
-      "Product design, systems thinking, interaction design, and front-end fluency for complex digital products.",
+      "Jeremy Rivera is a product designer who writes front-end code. Explore Homefinder, parcel locker kiosks, and how he orchestrates AI agents.",
     url: "/",
     siteName: "Jeremy Rivera | Product Designer",
     type: "website",
@@ -25,7 +25,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Jeremy Rivera | Product Designer",
     description:
-      "Product design, systems thinking, interaction design, and front-end fluency for complex digital products.",
+      "Jeremy Rivera is a product designer who writes front-end code. Explore Homefinder, parcel locker kiosks, and how he orchestrates AI agents.",
   },
   robots: {
     index: true,
